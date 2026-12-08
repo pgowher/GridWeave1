@@ -7,8 +7,6 @@ This bundle accompanies the current GridWeave benchmark paper. It includes the g
 | Resource | Units | Location |
 | --- | ---: | --- |
 | Reference corpus | 420 | [GridWeave/datasets/reference](GridWeave/datasets/reference/) |
-| Structural extension | 120 | [research/GridWeave_Paper1/extension/corpus_v0_2](research/GridWeave_Paper1/extension/corpus_v0_2/) |
-| Separately constructed fixtures | 98 | [research/GridWeave_Paper1/runs/paper1-study-v1/independent_fixtures](research/GridWeave_Paper1/runs/paper1-study-v1/independent_fixtures/) |
 
 Each resource keeps its public assessor inputs and sealed evaluator expectations in separate directories. The two prototypes share the same bundled reference corpus. During the study, assessors receive public-only copies and the scoring step joins evaluator labels to saved predictions.
 
