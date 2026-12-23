@@ -1,0 +1,175 @@
+{
+  "boundary_fixtures": {
+    "detected": [
+      "graph/contradiction_suppression",
+      "graph/deadline_precedence_bypass",
+      "graph/declared_scope_bypass",
+      "graph/exception_expiry_bypass",
+      "graph/roots_only",
+      "graph/scope_commitment_bypass",
+      "graph/signature_bypass",
+      "sql/contradiction_suppression",
+      "sql/deadline_precedence_bypass",
+      "sql/declared_scope_bypass",
+      "sql/exception_expiry_bypass",
+      "sql/roots_only",
+      "sql/scope_commitment_bypass",
+      "sql/signature_bypass"
+    ],
+    "units": 38
+  },
+  "calls_per_subset": 40,
+  "distinct_controls": 54,
+  "draws": 10000,
+  "exposure_by_operation": {
+    "graph/contradiction_suppression": {
+      "conflict": 27
+    },
+    "graph/deadline_precedence_bypass": {
+      "pre_deadline": 27
+    },
+    "graph/declared_scope_bypass": {
+      "scope_gap": 27
+    },
+    "graph/exception_expiry_bypass": {
+      "expiry_crossing": 27
+    },
+    "graph/replica_collapse": {
+      "CONTROL": 20,
+      "conflict": 2,
+      "expiry_crossing": 2,
+      "hidden_copy_twin": 2,
+      "lineage_gap": 1,
+      "omit_all": 2,
+      "omit_one": 2,
+      "permutation": 2,
+      "pre_deadline": 2,
+      "scope_gap": 2,
+      "signature_tamper": 2
+    },
+    "graph/roots_only": {
+      "CONTROL": 270,
+      "conflict": 27,
+      "expiry_crossing": 27,
+      "hidden_copy_twin": 27,
+      "lineage_gap": 22,
+      "omit_all": 27,
+      "omit_one": 27,
+      "permutation": 27,
+      "pre_deadline": 27,
+      "scope_gap": 27,
+      "signature_tamper": 27
+    },
+    "graph/scope_commitment_bypass": {
+      "lineage_gap": 27
+    },
+    "graph/signature_bypass": {
+      "signature_tamper": 27
+    },
+    "sql/contradiction_suppression": {
+      "conflict": 27
+    },
+    "sql/deadline_precedence_bypass": {
+      "pre_deadline": 27
+    },
+    "sql/declared_scope_bypass": {
+      "scope_gap": 27
+    },
+    "sql/exception_expiry_bypass": {
+      "expiry_crossing": 27
+    },
+    "sql/replica_collapse": {
+      "CONTROL": 20,
+      "conflict": 2,
+      "expiry_crossing": 2,
+      "hidden_copy_twin": 2,
+      "lineage_gap": 1,
+      "omit_all": 2,
+      "omit_one": 2,
+      "permutation": 2,
+      "pre_deadline": 2,
+      "scope_gap": 2,
+      "signature_tamper": 2
+    },
+    "sql/roots_only": {
+      "CONTROL": 270,
+      "conflict": 27,
+      "expiry_crossing": 27,
+      "hidden_copy_twin": 27,
+      "lineage_gap": 22,
+      "omit_all": 27,
+      "omit_one": 27,
+      "permutation": 27,
+      "pre_deadline": 27,
+      "scope_gap": 27,
+      "signature_tamper": 27
+    },
+    "sql/scope_commitment_bypass": {
+      "lineage_gap": 27
+    },
+    "sql/signature_bypass": {
+      "signature_tamper": 27
+    }
+  },
+  "mutant_evaluations": 10208,
+  "mutants": 16,
+  "seed": "rq3-baselines-1",
+  "strategies": {
+    "any_units_operation_blind": {
+      "all_16": 0.4372,
+      "maximum": 16,
+      "mean": 14.4938,
+      "minimum": 6,
+      "replica_collapse": 0.9555
+    },
+    "challenges_by_operation": {
+      "all_16": 0.9566,
+      "maximum": 16,
+      "mean": 15.9132,
+      "minimum": 14,
+      "replica_collapse": 0.9566
+    },
+    "challenges_operation_blind": {
+      "all_16": 0.9024,
+      "maximum": 16,
+      "mean": 15.798,
+      "minimum": 12,
+      "replica_collapse": 0.9593
+    },
+    "distinct_controls": {
+      "all_16": 0.0,
+      "maximum": 4,
+      "mean": 3.994,
+      "minimum": 2,
+      "replica_collapse": 0.997
+    },
+    "ordinary_positives": {
+      "all_16": 0.0,
+      "maximum": 4,
+      "mean": 4.0,
+      "minimum": 4,
+      "replica_collapse": 1.0
+    },
+    "pairs_by_operation": {
+      "all_16": 0.79,
+      "maximum": 16,
+      "mean": 15.58,
+      "minimum": 14,
+      "replica_collapse": 0.79
+    },
+    "pairs_operation_blind": {
+      "all_16": 0.3672,
+      "maximum": 16,
+      "mean": 14.2586,
+      "minimum": 6,
+      "replica_collapse": 0.8012
+    },
+    "unpaired_challenges_and_controls": {
+      "all_16": 0.9701,
+      "maximum": 16,
+      "mean": 15.9402,
+      "minimum": 14,
+      "replica_collapse": 0.9701
+    }
+  }
+}

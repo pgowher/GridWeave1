@@ -1,7 +1,7 @@
 {
   "status": "READY_FOR_VERCLO_INPUT",
   "version": "GridWeave-0.2.0",
-  "dataset": "${ARCHIVE_ROOT}/Implementations/VERCLO_PhD/GridWeave/datasets/reference",
+  "dataset": "${ARTIFACT_ROOT}/GridWeave/datasets/reference",
   "manifest_sha256": "35778ae20cf2cda8a2c719b0713ee9c3fc2158eac75fb46679f35cae44db9b9f",
   "materialized_cases": 420,
   "pairs": 210,

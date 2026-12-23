@@ -3,7 +3,6 @@
   "identifying_paths_replaced": [
     "GridWeave/validation/reference-dataset.json",
     "GridWeave/validation/standalone-check.json",
-    "manuscript-evidence/figures/results_provenance.json",
     "research/GridWeave_Paper1/PROTOTYPE_STATUS.json",
     "research/GridWeave_Paper1/README.md",
     "research/GridWeave_Paper1/RUNNING_THE_STUDY.md",
@@ -46,7 +45,6 @@
   ],
   "affected_checksums_refreshed": [
     "SHA256SUMS",
-    "manuscript-evidence/figures/results_provenance.json",
     "research/GridWeave_Paper1/corrections/2026-11-08-contract-v1/active_source_manifest.json",
     "research/GridWeave_Paper1/corrections/2026-11-08-contract-v1/completion.json",
     "research/GridWeave_Paper1/corrections/2026-11-08-contract-v1/recorded_source_replay/summary.json",
@@ -75,5 +73,13 @@
     "research/GridWeave_Paper1/RUNNING_THE_STUDY.md",
     ".gitignore",
     ".gitattributes"
+  ],
+  "post_hoc_additions": [
+    "research/GridWeave_Paper1/scripts/rq3_baselines.py",
+    "research/GridWeave_Paper1/evidence/rq3_baselines.json"
+  ],
+  "records_not_included": [
+    "manuscript-evidence/figures/results_provenance.json",
+    "manuscript-evidence/qa/semantic_coverage.json"
   ]
 }

@@ -6,14 +6,14 @@
   "generation_source_id": "17512fe51989b0a9928ca6dbcacb0f8cb4a506d806e66038872851eb9724e98b",
   "runtime": {
     "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
-    "prefix": "${ARCHIVE_ROOT}/Implementations/VERCLO_PhD/GridWeave/.venv",
+    "prefix": "${ARTIFACT_ROOT}/GridWeave/.venv",
     "modules": {
-      "gridweave": "${ARCHIVE_ROOT}/Implementations/VERCLO_PhD/GridWeave/src/gridweave/__init__.py",
-      "paeforge_pipeline": "${ARCHIVE_ROOT}/Implementations/VERCLO_PhD/GridWeave/support/PaEForge/src/paeforge_pipeline/__init__.py",
-      "verclo": "${ARCHIVE_ROOT}/Implementations/VERCLO_PhD/GridWeave/support/HTGLThesis/src/verclo/__init__.py",
-      "cryptography": "${ARCHIVE_ROOT}/Implementations/VERCLO_PhD/GridWeave/.venv/lib/python3.14/site-packages/cryptography/__init__.py",
-      "jsonschema": "${ARCHIVE_ROOT}/Implementations/VERCLO_PhD/GridWeave/.venv/lib/python3.14/site-packages/jsonschema/__init__.py",
-      "pyarrow": "${ARCHIVE_ROOT}/Implementations/VERCLO_PhD/GridWeave/.venv/lib/python3.14/site-packages/pyarrow/__init__.py"
+      "gridweave": "${ARTIFACT_ROOT}/GridWeave/src/gridweave/__init__.py",
+      "paeforge_pipeline": "${ARTIFACT_ROOT}/GridWeave/support/PaEForge/src/paeforge_pipeline/__init__.py",
+      "verclo": "${ARTIFACT_ROOT}/GridWeave/support/HTGLThesis/src/verclo/__init__.py",
+      "cryptography": "${ARTIFACT_ROOT}/GridWeave/.venv/lib/python3.14/site-packages/cryptography/__init__.py",
+      "jsonschema": "${ARTIFACT_ROOT}/GridWeave/.venv/lib/python3.14/site-packages/jsonschema/__init__.py",
+      "pyarrow": "${ARTIFACT_ROOT}/GridWeave/.venv/lib/python3.14/site-packages/pyarrow/__init__.py"
     },
     "dependencies": {
       "cryptography": "46.0.5",
@@ -31,7 +31,7 @@
   "reference_dataset": {
     "status": "READY_FOR_VERCLO_INPUT",
     "version": "GridWeave-0.2.0",
-    "dataset": "${ARCHIVE_ROOT}/Implementations/VERCLO_PhD/GridWeave/datasets/reference",
+    "dataset": "${ARTIFACT_ROOT}/GridWeave/datasets/reference",
     "manifest_sha256": "35778ae20cf2cda8a2c719b0713ee9c3fc2158eac75fb46679f35cae44db9b9f",
     "materialized_cases": 420,
     "pairs": 210,
